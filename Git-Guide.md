@@ -10,36 +10,36 @@ There are some git tools that can make your workflow a little bit more automated
 
 These tools allow you to work with git without using the CLI.
 
+## Feature Branches
+
 Branches are a way to isolate the changes you want to make into their own little space. Benefits:
 
 * You never have to worry that you're breaking anything for everyone else
 * You can experiment freely without consequence
 * Your changes can be integrated with other changes easily
 
-Use feature branches to submit changes to the project. There are 2 rules 
+Use feature branches to submit changes to the project. There are 2 rules: 
 
 1. Never make changes to `master/main` branch
 1. Never merge your own code.
 
 If you're using a git desktop tool (such as Git GUI, Github Desktop, Git Tower, etc), you'll have one-click buttons on a toolbar for the most common tasks. So you won't need to worry about using the CLI too much. 
 
-## CLI
-
 > NOTE: The terms 'CLI' and 'terminal' refer to the same thing: the command line prompt that you use to type commands into the computer.
 
-**How to download updates (pull)**
+### How to download updates (pull)
 
 * Navigate to the project folder root
 * Make sure you're on the `main` branch
 * `git pull origin main`
 
-**How to upload updates (push)**
+### How to upload updates (push)
 
 * Navigate to the project folder root
 * Make sure you're on the relevant branch that you want to upload
 * `git push origin YOUR_BRANCH_NAME`
 
-**How to create feature branches (checkout)**
+### How to create feature branches (checkout)
 
 Even if you use a desktop tool, you'll still need to use the CLI to create new branches. However, if the branch already exists, you can monitor it from your preferred git desktop tool.
 
