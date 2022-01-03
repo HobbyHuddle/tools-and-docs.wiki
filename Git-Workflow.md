@@ -1,5 +1,3 @@
-# Team Workflow
-
 The goals are:
 
 * support each other
