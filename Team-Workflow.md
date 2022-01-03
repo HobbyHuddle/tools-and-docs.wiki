@@ -31,18 +31,18 @@ We want to encourage feedback so at least 1 code review is required before any c
 
 We want to make sure that anyone can join a project and understand how to contribute. To make it easier, here's some guidelines.
 
-**Small Changes**
+🔹 **Small Changes**
 
 Its easy to get carried away and write a ton of code. But large changes are very difficult to review and give feedback on. They're also hard to understand without extensive manual testing. You're more likely to be waiting around for someone to merge your code, which in turn can stop you from continuing to work.
 
 Small changes are very easy to review and it makes getting feedback quick and simple. Anyone can read a small change within a few minutes and merge the code quickly.
 
-**Focus on Function**
+🔹 **Focus on Function**
 
 Sometimes we can lose sight of our ultimate goal: build a working game. Everyone has different ways of working and thinking, and those are our strengths!
 
 When reviewing code and giving feedback, focus on functionality and making things work. 
 
-**Consistency**
+🔹 **Consistency**
 
-Conventions are very useful for communicating with other developers what you're intentions are. However, they're not more important than making a working game. Once the team has settled on an approach, its a lot easier to stick with it so that its easier for others to contribute.
+Conventions are very useful for communicating with other developers what your intentions are. However, they're not more important than making a working game. Once the team has settled on an approach, its a lot easier to stick with it so that its easier for others to contribute.
