@@ -25,6 +25,8 @@ Use feature branches to submit changes to the project. There are 2 rules:
 
 If you're using a git desktop tool (such as Git GUI, Github Desktop, Git Tower, etc), you'll have one-click buttons on a toolbar for the most common tasks. So you won't need to worry about using the CLI too much. 
 
+Its possible that your git desktop tool has options to create branches, pull/push changes and many other things with the click of a button! So make sure to check there first before using the CLI. It should make your life easier.
+
 > NOTE: The terms 'CLI' and 'terminal' refer to the same thing: the command line prompt that you use to type commands into the computer.
 
 ### How to download updates (pull)
