@@ -55,12 +55,3 @@ Once you're done coding, save your changes and push your branch to the project r
 
 * Find your branch in the drop down menu.
 * Click the "Create Pull Request" button 
-
-## Collaboration
-
-* [Discord](https://discord.gg/GHtTV2B7)
-* [Project Board](https://trello.com/b/03rH8V64/project-1)
-
-Every project from Hobby Huddle is open to all who want to join. The only rule is that you must see the project to the finish line if you decide to participate. 
-
-Everything you need to know about a given project can be found on the project board.
