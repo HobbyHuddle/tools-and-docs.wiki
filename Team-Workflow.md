@@ -1,4 +1,4 @@
-The goals are:
+Our goals are:
 
 * support each other
 * get/give feedback
@@ -7,6 +7,17 @@ The goals are:
 
 Collaborating on a code base is challenging! But we can make it easy with just a couple of simple rules.
 
+## Tasks
+
+The project board has a few columns to help us identify work that needs to be done, work thats being done, and work thats finished.
+
+* Backlog: these are tasks that haven't been started. if you want to start it, put your name on it and move into the 'Doing' column :)
+* Design: items that we're brainstorming and planning together. this is everyones work.
+* Doing: work thats in progress! anything in this column should some names on it!
+* Testing: items that need manual testing. open the game and give feedback!
+* Code Review: if you need a code review you can move your card here.
+* Done: ...done!
+
 ## Merging Your Code
 
 There are 2 steps:
@@ -14,7 +25,7 @@ There are 2 steps:
 1. Do your work on a feature branch, NOT the main branch 
 1. Create a pull request once you're done
 
-We want to encourage feedback so at least 1 code review is required before any code is merged. To learn more about feature branches and pull requests [check this out]()
+We want to encourage feedback so at least 1 code review is required before any code is merged. To learn more about feature branches and pull requests [check this out](https://github.com/HobbyHuddle/tools-and-docs/wiki/Git-Guide).
 
 ## Tips for a Smooth Workflow
 
