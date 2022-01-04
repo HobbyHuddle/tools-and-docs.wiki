@@ -25,7 +25,7 @@ You can usually leave all the defaults in place. Also, all builds are local. You
 
 If you need to publish the builds for the rest of the team, you can upload them as project Releases.
 
-1. Create a new git tag (from the relevant branch): `git tag -a v1.x.x -m "Beta build 1 or some other name you want here"
+1. Create a new git tag (from the relevant branch): `git tag -a v1.x.x -m "Release name here"`
 1. Push the tag: `git push origin v1.x.x`
 1. Open Github project repo in your browser and click "Create new release" from the right sidebar.
 1. Select the tag you want to release and any other information.
