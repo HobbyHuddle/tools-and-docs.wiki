@@ -27,6 +27,17 @@ There are 2 steps:
 
 We want to encourage feedback so at least 1 code review is required before any code is merged. To learn more about feature branches and pull requests [check this out](https://github.com/HobbyHuddle/tools-and-docs/wiki/Git-Guide).
 
+## Code Review
+
+Any member of the team can review code! But there needs to be at least 1 review that approves of the changes before a PR can be merged. Reviews are a good chance to:
+
+- ask questions 
+- spot trouble early, such as maybe conflicts with work youre doing
+- make sure the changes are whats been promised by the task
+- encourage fellow team members!
+
+A review is as simple as giving a tiny bit of feedback to your fellow developer. Remember: focus on functionality. Our goal is to get the changes into the game sooner than later.
+
 ## Tips for a Smooth Workflow
 
 We want to make sure that anyone can join a project and understand how to contribute. To make it easier, here's some guidelines.
