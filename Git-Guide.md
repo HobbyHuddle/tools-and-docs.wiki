@@ -57,3 +57,14 @@ Once you're done coding, save your changes and push your branch to the project r
 
 * Find your branch in the drop down menu.
 * Click the "Create Pull Request" button 
+
+### How to Update a Feature Branch
+
+Lets say you're already started work on a feature branch, but someone else has merged new changes into `main` that you want. How can you update your branch with the new changes from `main`?
+
+* Navigate to the project folder.
+* Checkout `main` branch and update it: `git pull origin main`
+* Checkout your feature branch
+* Rebase: `git rebase main`
+
+If you're already on the feature branch, save all of your changes before you do the rebase! That way if things go bad, you can always roll the changes back and try again.
