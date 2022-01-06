@@ -27,6 +27,16 @@ There are 2 steps:
 
 We want to encourage feedback so at least 1 code review is required before any code is merged. To learn more about feature branches and pull requests [check this out](https://github.com/HobbyHuddle/tools-and-docs/wiki/Git-Guide).
 
+### Project Version and Settings
+
+These are things that you shouldn't change without asking the others working on the codebase. That's because changing these things reconfigures the project. That can mean:
+
+- triggering a team re-download of the engine
+- conflicting settings (your changes require a certain config while everyone else is working in a different way)
+- broken builds
+
+If you find yourself in need of unique project settings, ask in discord first.
+
 ## Code Review
 
 Any member of the team can review code! But there needs to be at least 1 review that approves of the changes before a PR can be merged. Reviews are a good chance to:
