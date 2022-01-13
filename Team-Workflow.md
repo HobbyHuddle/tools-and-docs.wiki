@@ -18,7 +18,7 @@ The project board has a few columns to help us identify work that needs to be do
 * Code Review: if you need a code review you can move your card here.
 * Done: ...done!
 
-## Merging Your Code
+## Merging Your Changes
 
 There are 2 steps:
 
