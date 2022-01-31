@@ -7,29 +7,23 @@ Our goals are:
 
 Collaborating on a code base is challenging! But we can make it easy with just a couple of simple rules.
 
-## Tasks
+[For tasks, check out the guide.](https://github.com/HobbyHuddle/tools-and-docs/wiki/The-Project-Board)
 
-The project board has a few columns to help us identify work that needs to be done, work thats being done, and work thats finished.
+## Getting Your Work In the Game
 
-* Backlog: these are tasks that haven't been started. if you want to start it, put your name on it and move into the 'Doing' column :)
-* Design: items that we're brainstorming and planning together. this is everyones work.
-* Doing: work thats in progress! anything in this column should some names on it!
-* Testing: items that need manual testing. open the game and give feedback!
-* Code Review: if you need a code review you can move your card here.
-* Done: ...done!
+First make sure you have been added to the Github team or you won't be able to add anything!.
 
-## Merging Your Changes
-
-There are 2 steps:
+There are 2 steps to adding your work:
 
 1. Do your work on a feature branch, NOT the main branch 
 1. Create a pull request once you're done
+1. ARTISTS and SOUND: You can push your changes directly to the `art` branch, without a pull request!
 
 We want to encourage feedback so at least 1 code review is required before any code is merged. To learn more about feature branches and pull requests [check this out](https://github.com/HobbyHuddle/tools-and-docs/wiki/Git-Guide).
 
 ### Project Version and Settings
 
-These are things that you shouldn't change without asking the others working on the codebase. That's because changing these things reconfigures the project. That can mean:
+These are things that you shouldn't change without asking the others working on the code base. The engine version and any project settings are very good examples of this. That's because changing these things re-configures the project. That can mean:
 
 - triggering a team re-download of the engine
 - conflicting settings (your changes require a certain config while everyone else is working in a different way)
@@ -46,7 +40,11 @@ Any member of the team can review code! But there needs to be at least 1 review 
 - make sure the changes are whats been promised by the task
 - encourage fellow team members!
 
-A review is as simple as giving a tiny bit of feedback to your fellow developer. Remember: focus on functionality. Our goal is to get the changes into the game sooner than later.
+A review is as simple as giving a tiny bit of feedback to your fellow developer. Remember: focus on functionality. Our goal is to get the changes into the game sooner than later. 
+
+To approve a review:
+
+![code review](https://imgur.com/undefined.jpg)
 
 ## Tips for a Smooth Workflow
 
