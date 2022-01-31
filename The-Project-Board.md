@@ -1,7 +1,7 @@
 The project board is where we place all of the tasks. If you're looking for something to do, this is where you should go!
 
 ## The Board
-[project board](https://imgur.com/a/Rxw8uPw.png)
+![project board](https://imgur.com/a/Rxw8uPw.jpg)
 
 * Design: The details and ideas that go into making decisions about what we're doing. Active at the beginning of projects.
 * Backlog: All tasks that haven't been started.
@@ -15,7 +15,7 @@ We use the comments on each task to communicate and let everyone else know about
 
 ## Tasks
 
-[task](https://imgur.com/3WiGmbB.jpg)
+![task](https://imgur.com/3WiGmbB.jpg)
 
 Each card on the board is a task. In this card you can see some important info:
 
