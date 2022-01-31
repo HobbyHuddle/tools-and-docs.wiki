@@ -44,7 +44,7 @@ A review is as simple as giving a tiny bit of feedback to your fellow developer.
 
 To approve a review:
 
-![code review](https://imgur.com/undefined.jpg)
+![code review](https://imgur.com/8XJgmKB.jpg)
 
 ## Tips for a Smooth Workflow
 
