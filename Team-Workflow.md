@@ -17,7 +17,7 @@ There are 2 steps to adding your work:
 
 1. Do your work on a feature branch, NOT the main branch 
 1. Create a pull request once you're done
-1. ARTISTS and SOUND: You can push your changes directly to the `art` branch, without a pull request!
+1. ARTISTS and SOUND: You can use the Google Drive to share assets and add your finished assets to the repo as needed. This can lower the amount of time you spend using Github.
 
 We want to encourage feedback so at least 1 code review is required before any code is merged. To learn more about feature branches and pull requests [check this out](https://github.com/HobbyHuddle/tools-and-docs/wiki/Git-Guide).
 
