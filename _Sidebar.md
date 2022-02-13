@@ -6,7 +6,7 @@
 - [[Designers Workflow|Designers-Workflow]]
 - [[Artist Workflow|Artist-Workflow]]
 - [[Testing Workflow|Testing-Workflow]]
-- [[Game Release|Build-Workflow]]
+- [[Game Release Workflow|Release-Workflow]]
 
 ## Project Resources
 
