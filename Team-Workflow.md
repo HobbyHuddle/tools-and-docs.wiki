@@ -31,7 +31,7 @@ Since we're working as a team separated by long distances, different time zones 
 * `Project`: In the root folder of every project is a `meetings.docx` which contains stuff usually found in discord announcements. 
 * `Project/Art`: All art assets and relevant sub-folders (such as `Art/Characters` or `Art/Environments`).
 * `Project/Sound`: All sound assets and relevant sub-folders (such as `Sound/SFX` or `Sound/Environments`).
-* `Project/References`: images, sounds and any other files we use publicly.
+* `Project/Public`: images, sounds and any other files we use publicly.
 
 ![HH project view](https://imgur.com/GfvG1X7.jpg)
 
