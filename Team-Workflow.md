@@ -1,4 +1,4 @@
-Our goals are:
+Our top goals are:
 
 * support each other
 * get/give feedback
@@ -9,19 +9,36 @@ Collaborating on a code base is challenging! But we can make it easy with just a
 
 [For tasks, check out the guide.](https://github.com/HobbyHuddle/tools-and-docs/wiki/The-Project-Board)
 
-## Getting Your Work In the Game
+## How to Contribute
 
-First make sure you have been added to the Github team or you won't be able to add anything!.
+First make sure you have been added to the Github team or you won't be able to add anything! You can ask for access in Discord if you haven't already been invited.
 
-There are 2 steps to adding your work:
+### For Programmers and Level Designers
+
+There are 2 steps to adding your work if you're working within the game engine (such as Unity, Godot or whichever we're using):
 
 1. Do your work on a feature branch, NOT the main branch 
 1. Create a pull request once you're done
-1. ARTISTS and SOUND: You can use the Google Drive to share assets and add your finished assets to the repo as needed. This can lower the amount of time you spend using Github.
+
+### For Art and Sound
+
+You should use the Google Drive to share all art work. The main goal is to share the current state of project work and that includes prototypes, drafts and finished work. By sharing the work at all stages, you can get feedback but this will also make it much easier for new people to pick up where you left off and understand what needs to be done next.
+
+1. Add your works-in-progress to the `Art/Drafts` folder.
+1. Share links to your work in discord to get feedback!
+1. Place FINISHED assets to the `Art` folder in the relevant sub-folder if necessary.
+
+Here's a breakdown of the folder structure for projects:
+
+* `HobbyHuddle` is the shared Google Drive. It contains all of the projects (`ProjectRoot` represents the name of a given project). 
+* `ProjectRoot/Art`: All art assets and relevant subfolders (such as `Art/Characters` or `Art/Environments`)
+* `ProjectRoot/Art/Drafts`: store art work in its unfinished state. That includes prototypes, outlines and drafts.
+* `ProjectRoot/Sound`: All sound assets and relevant subfolders (such as `Sound/SFX` or `Sound/Environments`)
+* `ProjectRoot/Sound/Drafts`: store art work in its unfinished state. That includes prototypes and drafts.
 
 We want to encourage feedback so at least 1 code review is required before any code is merged. To learn more about feature branches and pull requests [check this out](https://github.com/HobbyHuddle/tools-and-docs/wiki/Git-Guide).
 
-### Project Version and Settings
+## Project Version and Settings
 
 These are things that you shouldn't change without asking the others working on the code base. The engine version and any project settings are very good examples of this. That's because changing these things re-configures the project. That can mean:
 
@@ -40,7 +57,7 @@ Any member of the team can review code! But there needs to be at least 1 review 
 - make sure the changes are whats been promised by the task
 - encourage fellow team members!
 
-A review is as simple as giving a tiny bit of feedback to your fellow developer. Remember: focus on functionality. Our goal is to get the changes into the game sooner than later. 
+A review is actionable and specific. Focus on functionality. Our goal is to get the changes into the game sooner than later. 
 
 To approve a review:
 
