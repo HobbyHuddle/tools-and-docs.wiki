@@ -1,8 +1,8 @@
 ## Team Workflow
 
 - [[Overview|Team-Workflow]]
-- [[Programming Workflow|Team-Workflow]]
-- [[Artist Workflow|Art-Workflow]]
+- [[Designers Workflow|Designers-Workflow]]
+- [[Artist Workflow|Artist-Workflow]]
 - [[Testing Workflow|Testing-Workflow]]
 - [[Game Release|Build-Workflow]]
 
