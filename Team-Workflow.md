@@ -11,9 +11,14 @@ Collaborating on a code base is challenging! But we can make it easy with just a
 
 ## How to Contribute
 
-First make sure you have been added to the Github team or you won't be able to add anything! You can ask for access in Discord if you haven't already been invited.
+First make sure you have been added to the Github team or you won't be able to add anything! You can ask for access in Discord if you haven't already been invited. While you're at it, check our discord in the rules channel to make sure you have access to everything else.
 
 Next, follow the [[workflow for artists|art-workflow]] or the [[workflow for programmers|dev-workflow]] when you're ready to get start building things!
+
+Resources:
+
+- [[Trello Overview|The-Project-Board]]
+- [[Helpful Tools|tools]]
 
 ## Google Drive
 
@@ -34,11 +39,6 @@ Since we're working as a team separated by long distances, different time zones 
 * `Project/Public`: images, sounds and any other files we use publicly.
 
 ![HH project view](https://imgur.com/GfvG1X7.jpg)
-
-
-## Trello Project Board
-
-tbd 
 
 ## Discord
 
