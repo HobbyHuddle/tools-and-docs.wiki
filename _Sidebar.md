@@ -1,7 +1,7 @@
 ## Team Workflow
 
-- [Overview]()
-- [Programming Workflow]()
-- [Artist Workflow]()
-- [Testing Workflow]()
-- [Itch.io Release]()
+- [[Overview|Team-Workflow]]
+- [[Programming Workflow|Team-Workflow]]
+- [[Artist Workflow|Team-Workflow]]
+- [[Testing Workflow|Team-Workflow]]
+- [[Itch.io Release|Team-Workflow]]
