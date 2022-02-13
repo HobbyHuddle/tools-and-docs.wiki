@@ -13,7 +13,7 @@ Collaborating on a code base is challenging! But we can make it easy with just a
 
 First make sure you have been added to the Github team or you won't be able to add anything! You can ask for access in Discord if you haven't already been invited. While you're at it, check our discord in the rules channel to make sure you have access to everything else.
 
-Next, follow the [[workflow for artists|art-workflow]] or the [[workflow for programmers|dev-workflow]] when you're ready to get start building things!
+Next, follow the [[workflow for artists|art-workflow]] or the [[designers workflow|design-workflow]] when you're ready to get start building things!
 
 Resources:
 
@@ -24,7 +24,7 @@ Resources:
 
 Google drive can be used to share pretty much anything project related. All team members have access (please visit [discord rules](https://tinyurl.com/hh-discord-rules) if you don't have access and follow the steps).
 
-Since we're working as a team separated by long distances, different time zones and because many people move around from project to project each month, you must use the drive to share your works. Luckily, there's an [easy desktop tool](https://www.google.com/drive/download/ to make this seamless for you _and we highly recommend use it if you can_.
+Since we're working as a team separated by long distances, different time zones and because many people move around from project to project each month, you must use the drive to share your works. Luckily, there's an [easy desktop tool](https://www.google.com/drive/download/) to make this seamless for you _and we highly recommend you use it if you can_.
 
 **The Shared Drive**
 
