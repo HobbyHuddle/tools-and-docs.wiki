@@ -24,7 +24,7 @@ Resources:
 
 Google drive can be used to share pretty much anything project related. All team members have access (please visit [discord rules](https://tinyurl.com/hh-discord-rules) if you don't have access and follow the steps).
 
-Since we're working as a team separated by long distances, different time zones and because many people move around from project to project each month, you must use the drive to share your works. Luckily, there's an [easy desktop tool](https://www.google.com/drive/download/) to make this seamless for you _and we highly recommend you use it if you can_.
+Since we're working as a team separated by long distances, different time zones and because many people move around from project to project each month, [[artists|Artist-Workflow]] are required to use the drive to share your works. Luckily, there's an [easy desktop tool](https://www.google.com/drive/download/) to make this seamless for you _and we highly recommend you use it if you can_.
 
 **The Shared Drive**
 
