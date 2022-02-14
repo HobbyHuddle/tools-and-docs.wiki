@@ -9,7 +9,7 @@ Collaborating on a code base is challenging! But we can make it easy with just a
 
 ## How to Contribute
 
-First make sure you have been added to the Github team or you won't be able to add anything! You can ask for access in Discord if you haven't already been invited. While you're at it, check our discord in the rules channel to make sure you have access to everything else.
+First make sure you have been added to the Github and Google teams or you won't be able to add anything! You can  check our discord in the welcome channel to make sure you have access to everything else.
 
 Next, follow the [[workflow for artists|Artist-Workflow]] or the [[designers workflow|Designers-Workflow]] when you're ready to get start building things!
 
