@@ -7,8 +7,6 @@ Our top goals are:
 
 Collaborating on a code base is challenging! But we can make it easy with just a couple of simple rules.
 
-[For tasks, check out the guide.](https://github.com/HobbyHuddle/tools-and-docs/wiki/The-Project-Board)
-
 ## How to Contribute
 
 First make sure you have been added to the Github team or you won't be able to add anything! You can ask for access in Discord if you haven't already been invited. While you're at it, check our discord in the rules channel to make sure you have access to everything else.
