@@ -16,7 +16,7 @@ Next, follow the [[workflow for artists|Artist-Workflow]] or the [[designers wor
 Resources:
 
 - [[Trello Overview|The-Project-Board]]
-- [[Helpful Tools|tools]]
+- Check the right sidebar for tool guides!
 
 ## Google Drive
 
