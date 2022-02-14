@@ -43,8 +43,8 @@ Discord is pretty straightforwardly the single best place to go to ask questions
 
 There's also some handy channels to visit:
 
-* Rules: get access to tools and learn how we work
-* Announcements: updated every week with current project info
-* Introductions: if you haven't PLEASE go introduce yourself :) you'll feel better.
+* #Welcome: get access to tools and learn how we work
+* #Announcements: updated every week with current project info
+* #Introductions: if you haven't PLEASE go introduce yourself :) you'll feel better.
 
 ![discord view](https://imgur.com/cxZ2wPF.jpg)
