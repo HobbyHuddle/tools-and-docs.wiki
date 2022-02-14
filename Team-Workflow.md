@@ -1,11 +1,10 @@
-Our top goals are:
+We've established a basic team workflow to help you start contributing. These rules and guides aren't here to make your life hard but to fulfill our goals:
 
 * support each other
 * get/give feedback
 * make working on the project as easy as possible
-* minimize bugs
 
-Collaborating on a code base is challenging! But we can make it easy with just a couple of simple rules.
+Always remember that there are others working on the project too and there will be newer members still! Our workflow ensures its easy to onboard new members and give current members consistency.
 
 ## How to Contribute
 
