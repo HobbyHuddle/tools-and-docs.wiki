@@ -17,14 +17,14 @@ There are 2 ways to use Git: a desktop client or the terminal (a.k.a. command li
 First [install Git](https://git-scm.com/downloads). This will give you the following tools:
 
 - Git
-- Git GUI
+- Git GUI (desktop GUI)
 - Git Bash (CLI)
 
-This can be done in different ways depending on how you choose to use Git: desktop tool or CLI. Desktop tools include:
+Alternative desktop tools include:
 
 - Github Desktop
-- Git GUI (comes packaged with Git on install)
-- Git Kraken or Git Tower
+- Git Kraken
+- Git Tower
 
 These tools allow you to work with git without using the CLI. If you're using a Desktop tool, use one of the quick guides on how to use them.
 
