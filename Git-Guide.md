@@ -1,70 +1,114 @@
 Git takes a bit of practice to get used to, but it ultimately ensures you dont lose your work and that you can easily merge your work with others'.
 
-## Optional Tools
+**What is Git?**
 
-There are some git tools that can make your workflow a little bit more automated and easier. If you're not comfortable with the CLI (command line), you can give these a try:
+Git is a tool for managing your software projects. It does this by keeping track of every change made to the project. Some terms to be familiar with:
+
+* Repository: this is the project folder that the code lives in. 
+* Version control: because git tracks all changes, it keeps track of different versions of your project.
+* Github.com: Github is a cloud service that stores git repositories. Github is to git what Dropbox is to text documents.
+
+There are 2 ways to use Git: a desktop client or the terminal (a.k.a. command line interface or CLI). The former offers a user friendly graphical UI while the later can only be used by typing git commands into the computer.
+
+> NOTE: The terms 'CLI' and 'terminal' refer to the same thing: the command line prompt that you use to type commands into the computer.
+
+## Install Git
+
+First [install Git](https://git-scm.com/downloads). This will give you the following tools:
+
+- Git
+- Git GUI
+- Git Bash (CLI)
+
+This can be done in different ways depending on how you choose to use Git: desktop tool or CLI. Desktop tools include:
 
 - Github Desktop
 - Git GUI (comes packaged with Git on install)
 - Git Kraken or Git Tower
 
-These tools allow you to work with git without using the CLI.
+These tools allow you to work with git without using the CLI. If you're using a Desktop tool, use one of the quick guides on how to use them.
 
-## Feature Branches
+## Git CLI Workflow
 
-Branches are a way to isolate the changes you want to make into their own little space. Benefits:
+This guide will help you learn the basic git commands to download and update your copy of the project.
 
-* You never have to worry that you're breaking anything for everyone else
-* You can experiment freely without consequence
-* Your changes can be integrated with other changes easily
+**Download the Project**
 
-Use feature branches to submit changes to the project. There are 2 rules: 
+Also known as cloning the repository.
+
+1. Visit the Github project.
+1. Click the green button on the top right and copy and paste the HTTPS link.
+
+> NOTE: If you're using Github Desktop, you also have the option to download the project from there instead.
+
+![gh clone](https://imgur.com/NVC2lPc.jpg)
+
+***
+
+Once you've copied the HTTPS link, **open Git Bash** and type the following commands:
+
+```
+cd Documents
+git clone PASTE/YOUR/HTTPS_OR_SSH/REPO/LINK/HERE
+```
+
+![git bash](https://imgur.com/TDocNqK.jpg)
+
+Open your `Documents` folder and you should see the new project directory there. 
+
+## Feature Branch Workflow
+
+There are 2 rules: 
 
 1. Never make changes to `master/main` branch
 1. Never merge your own code.
 
-If you're using a git desktop tool (such as Git GUI, Github Desktop, Git Tower, etc), you'll have one-click buttons on a toolbar for the most common tasks. So you won't need to worry about using the CLI too much. 
+Branches are a way to isolate the changes you want to make into their own little space so that you never have to worry that you're breaking anything for everyone else. Your changes can also be integrated with others' easily.
 
-Its possible that your git desktop tool has options to create branches, pull/push changes and many other things with the click of a button! So make sure to check there first before using the CLI. It should make your life easier.
+> NOTE: The default branch for a repository is either named `main` or `master`. It can vary, so check your teams project to see which one its using!
 
-> NOTE: The terms 'CLI' and 'terminal' refer to the same thing: the command line prompt that you use to type commands into the computer.
+All commands below assume that you have Git Bash (or other terminal) open in the project root folder. You must be inside of the project root to run git commands. To get there, open Git Bash and type: `cd Documents/ProjectFolderNameHere`.
 
-### How to download updates (pull)
+These are the commands you'll use most often:
 
-* Navigate to the project folder root
-* Make sure you're on the `main` branch
-* `git pull origin main`
+* Create a branch: `git checkout -b feature/MY_BRANCH_NAME`
+* Switch branches: `git checkout BRANCH_NAME`
+* Download updates (pull): `git pull origin main`
+* Upload your changes (push): `git push origin feature/MY_BRANCH_NAME`
 
-### How to upload updates (push)
+## Getting Started
 
-* Navigate to the project folder root
-* Make sure you're on the relevant branch that you want to upload
-* `git push origin YOUR_BRANCH_NAME`
+Now that you've got your tools and downloaded the project, it's time to get to work by creating a feature branch. 
 
-### How to create feature branches (checkout)
+First update the `master` branch to make sure you have the latest changes. Next, your workflow to get started should look like this:
 
-Even if you use a desktop tool, you'll still need to use the CLI to create new branches. However, if the branch already exists, you can monitor it from your preferred git desktop tool.
+```
+git pull origin master
+git checkout -b feature/MY_NEW_BRANCH_NAME
+```
 
-Before you create a branch, make sure you first update the `main` branch! You should also make sure there are no outstanding changes.
+...and start coding :) Once you're done with all of your changes: 
 
-* Navigate to the project folder using your git desktop tool or file explorer.
-* Right click the root folder and select the option for opening it in the terminal.
-* `git pull origin main`  (to update your project first)
-* `git checkout -b feature/myBranchName`
-* Start coding!
+```
+git add .
+git commit -m "Added a feature to control player movement."
+git push origin feature/MY_NEW_BRANCH_NAME
+```
 
-Once you're done coding, save your changes and push your branch to the project repo. Then you can make a pull request (PR) so others can merge it:
+**Pull Requests**
 
-* Find your branch in the drop down menu.
-* Click the "Create Pull Request" button 
+Now that you've pushed your branch to Github, go to the repository and create a pull request:
+
+![create pr](https://imgur.com/lwG5r47.jpg)
+***
+![create pr](https://imgur.com/p6Vy4NM.jpg)
 
 ### How to Update a Feature Branch
 
-Lets say you're already started work on a feature branch, but someone else has merged new changes into `main` that you want. How can you update your branch with the new changes from `main`?
+Lets say you're already started work on a feature branch, but someone else has merged new changes into `master` that you want. How can you update your branch with the new changes from `master`?
 
-* Navigate to the project folder.
-* Checkout `main` branch and update it: `git pull origin main`
-* Checkout your feature branch
-* Rebase: `git rebase main`
-
-If you're already on the feature branch, save all of your changes before you do the rebase! That way if things go bad, you can always roll the changes back and try again.
+* Save your current work on your feature branch
+* Switch to `master`: `git checkout master`
+* Download updates: `git pull origin master`
+* Checkout your feature branch: `git checkout feature/myBranch`
+* Add your changes on top of the updates: `git rebase master`
