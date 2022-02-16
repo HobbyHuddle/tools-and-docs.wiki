@@ -1,12 +1,12 @@
-Git takes a bit of practice to get used to, but it ultimately ensures you dont lose your work and that you can easily merge your work with others'.
-
 **What is Git?**
 
-Git is a tool for managing your software projects. It does this by keeping track of every change made to the project. Some terms to be familiar with:
+Git keeps track of every change made to the project. Some terms to be familiar with:
 
 * Repository: this is the project folder that the code lives in. 
 * Version control: because git tracks all changes, it keeps track of different versions of your project.
 * Github.com: Github is a cloud service that stores git repositories. Github is to git what Dropbox is to text documents.
+
+Git does NOT automatically "sync" or update any project files. It's up to you to download all updates when you need them and upload all changes when you're done working.
 
 There are 2 ways to use Git: a desktop client or the terminal (a.k.a. command line interface or CLI). The former offers a user friendly graphical UI while the later can only be used by typing git commands into the computer.
 
