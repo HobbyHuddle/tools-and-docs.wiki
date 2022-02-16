@@ -69,18 +69,11 @@ Branches are a way to isolate the changes you want to make into their own little
 
 All commands below assume that you have Git Bash (or other terminal) open in the project root folder. You must be inside of the project root to run git commands. To get there, open Git Bash and type: `cd Documents/ProjectFolderNameHere`.
 
-These are the commands you'll use most often:
-
-* Create a branch: `git checkout -b feature/MY_BRANCH_NAME`
-* Switch branches: `git checkout BRANCH_NAME`
-* Download updates (pull): `git pull origin main`
-* Upload your changes (push): `git push origin feature/MY_BRANCH_NAME`
-
 ## Getting Started
 
 Now that you've got your tools and downloaded the project, it's time to get to work by creating a feature branch. 
 
-First update the `master` branch to make sure you have the latest changes. Next, your workflow to get started should look like this:
+First update the `master` branch to make sure you have the latest changes. Then create a new branch to work on:
 
 ```
 git pull origin master
@@ -112,3 +105,10 @@ Lets say you're already started work on a feature branch, but someone else has m
 * Download updates: `git pull origin master`
 * Checkout your feature branch: `git checkout feature/myBranch`
 * Add your changes on top of the updates: `git rebase master`
+
+## Command Cheatsheet
+
+* Create a branch: `git checkout -b feature/MY_BRANCH_NAME`
+* Switch branches: `git checkout BRANCH_NAME`
+* Download updates (pull): `git pull origin main`
+* Upload your changes (push): `git push origin feature/MY_BRANCH_NAME`
